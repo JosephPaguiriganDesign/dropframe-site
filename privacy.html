@@ -6,9 +6,9 @@
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#FFFFFF">
 <title>Privacy Policy · Dropframe</title>
-<meta name="description" content="Privacy Policy for Dropframe for iPhone: one photo at a time, consent before Google Gemini processing, immediate deletion, no photo storage, no training on your photos.">
+<meta name="description" content="Privacy Policy for Dropframe for iPhone: one photo at a time, consent before Google Gemini or Cloudflare Workers AI processing, immediate deletion, no photo storage, no training on your photos.">
 <meta property="og:title" content="Privacy Policy · Dropframe">
-<meta property="og:description" content="Privacy Policy for Dropframe for iPhone: one photo at a time, consent before Google Gemini processing, immediate deletion, no photo storage, no training on your photos.">
+<meta property="og:description" content="Privacy Policy for Dropframe for iPhone: one photo at a time, consent before Google Gemini or Cloudflare Workers AI processing, immediate deletion, no photo storage, no training on your photos.">
 <meta property="og:image" content="https://josephpaguirigandesign.github.io/dropframe-site/assets/icon-512.png">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/favicon.png" type="image/png">
@@ -40,8 +40,8 @@
         <p style="margin-bottom:8px"><strong>The short version</strong></p>
         <ul>
           <li>Dropframe only sees the single photo you pick. It never asks to read your full photo library.</li>
-          <li>Before your first swap, Dropframe asks for your consent and tells you that the photo is processed by <strong>Google Gemini</strong> solely to replace the background.</li>
-          <li>Dropframe’s backend is stateless: your photo is deleted as soon as your result returns. We do not store your photos on our servers.</li>
+          <li>Before your first swap, Dropframe asks for your consent and tells you that the photo is processed by <strong>Google Gemini or Cloudflare Workers AI (FLUX.2)</strong> solely to replace the background.</li>
+          <li>Dropframe’s backend doesn’t store your photos: your photo is deleted as soon as your result returns.</li>
           <li>Dropframe does not use your photos to train AI models, and does not create or store biometric data or faceprints.</li>
           <li>No accounts, no ads, no analytics, no tracking.</li>
         </ul>
@@ -55,7 +55,7 @@
         <ol>
           <li><a href="#who">Who we are</a></li>
           <li><a href="#photos">Your photos</a></li>
-          <li><a href="#ai">AI processing with Google Gemini</a></li>
+          <li><a href="#ai">AI processing with Google Gemini and Cloudflare Workers AI</a></li>
           <li><a href="#consent">Your consent</a></li>
           <li><a href="#retention">Deletion and retention</a></li>
           <li><a href="#biometric">Faces and biometric data</a></li>
@@ -82,26 +82,26 @@
       <ul>
         <li><strong>Single-photo picker only.</strong> You choose photos with Apple’s system photo picker. The picker runs outside the app and hands Dropframe only the one photo you select. Dropframe does not request permission to read your photo library.</li>
         <li><strong>Camera, only if you choose it.</strong> If you tap the camera button, Dropframe asks for camera permission so you can snap a new photo for a swap. Nothing is captured unless you take the photo.</li>
-        <li><strong>Add-only saving.</strong> When you save a 4:5 photo or a 3-second reveal clip, Dropframe asks only for permission to add items to Photos. It cannot view or change what is already in your library.</li>
+        <li><strong>Saves to Photos without reading your library.</strong> When you save a 4:5 photo or a 3-second reveal clip, Dropframe asks only for permission to add items to Photos. It cannot view or change what is already in your library.</li>
         <li><strong>On-device checks.</strong> Before a swap, Apple’s Vision framework checks your photo on your iPhone (for example, whether a person is visible and whether the photo is very dark). These checks happen on your device.</li>
       </ul>
 
-      <h2 id="ai" class="anchor">3. AI processing with Google Gemini</h2>
-      <p>To replace the background of your photo, Dropframe uses a third-party AI service: <strong>Google Gemini</strong>, provided by Google.</p>
+      <h2 id="ai" class="anchor">3. AI processing with Google Gemini and Cloudflare Workers AI</h2>
+      <p>To replace the background of your photo, Dropframe uses third-party AI services: <strong>Google Gemini</strong>, provided by Google, or <strong>Cloudflare Workers AI (FLUX.2)</strong>, provided by Cloudflare. If Google Gemini is unavailable or at capacity, the swap may be processed by Cloudflare Workers AI (FLUX.2) instead.</p>
       <ul>
         <li><strong>What is sent:</strong> the single photo you picked (with its orientation corrected), plus a text description of the backdrop you chose, such as the spot name, city and lighting.</li>
         <li><strong>Why:</strong> solely to generate your result by replacing the background while keeping the people in your photo as they are.</li>
-        <li><strong>Who receives it:</strong> your photo passes through Dropframe’s backend, hosted on Cloudflare Workers, which forwards it to Google Gemini and returns the result to your iPhone. Cloudflare and Google process the photo only to provide this service.</li>
+        <li><strong>Who receives it:</strong> your photo passes through Dropframe’s backend, hosted on Cloudflare Workers, which forwards it to Google Gemini or Cloudflare Workers AI (FLUX.2) and returns the result to your iPhone. Cloudflare and Google process the photo only to provide this service.</li>
         <li><strong>What is not sent:</strong> your name, email, Apple ID, contacts, location, other photos, or your Drops balance.</li>
       </ul>
       <p>Google handles data it receives through the Gemini API under the <a href="https://ai.google.dev/gemini-api/terms" rel="noopener">Gemini API Additional Terms of Service</a> and the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. Under those terms, Google may log prompts and responses for a limited time to detect abuse and meet legal requirements, and its handling of content depends on the service tier and region. We require that any third party that receives your photo provides the same or equal protection of your data as described in this policy.</p>
 
       <h2 id="consent" class="anchor">4. Your consent</h2>
-      <p>No photo leaves your iPhone until you agree. Before your first swap, Dropframe shows an AI photo processing notice that names Google Gemini, explains what is sent and why, and asks you to confirm. If you do not agree, no photo is sent and no swap is made. You can review or revoke your consent at any time in <strong>Settings › AI Photo Processing</strong>. After you revoke it, Dropframe asks again before the next swap.</p>
+      <p>No photo leaves your iPhone until you agree. Before your first swap, Dropframe shows an AI photo processing notice that names Google Gemini and Cloudflare Workers AI (FLUX.2), explains what is sent and why, and asks you to confirm. If you do not agree, no photo is sent and no swap is made. You can review or revoke your consent at any time in <strong>Settings › AI Photo Processing</strong>. After you revoke it, Dropframe asks again before the next swap.</p>
 
       <h2 id="retention" class="anchor">5. Deletion and retention</h2>
       <ul>
-        <li>Dropframe’s backend is <strong>stateless</strong>. It processes each request in memory and does not write your photo or result to a database or file storage.</li>
+        <li>Dropframe’s backend <strong>doesn’t store your photos</strong>. It processes each request in memory and does not write your photo or result to a database or file storage.</li>
         <li>Your photo is <strong>deleted immediately after your result is returned</strong> to your iPhone.</li>
         <li>We do not keep copies of your photos or results on our servers.</li>
         <li>Dropframe does not use your photos or results to train AI models.</li>
@@ -132,7 +132,8 @@
       <h2 id="providers" class="anchor">11. Service providers</h2>
       <ul>
         <li><strong>Google (Gemini API):</strong> AI background replacement, only after your consent.</li>
-        <li><strong>Cloudflare (Workers):</strong> hosts Dropframe’s stateless backend that relays swap requests and reports. Like most internet services, Cloudflare may process technical connection data such as IP address to deliver and protect the service.</li>
+        <li><strong>Cloudflare Workers AI (FLUX.2):</strong> AI background replacement when Google Gemini is unavailable or at capacity, only after your consent. Processing happens in memory, your photo is deleted immediately after your result returns, and it is not used to train AI models.</li>
+        <li><strong>Cloudflare (Workers):</strong> hosts Dropframe’s backend, which doesn’t store your photos and relays swap requests and reports. Like most internet services, Cloudflare may process technical connection data such as IP address to deliver and protect the service.</li>
         <li><strong>Apple:</strong> App Store distribution, In-App Purchase processing, and refunds.</li>
       </ul>
       <p>We do not sell or rent personal information, and we do not share it for advertising.</p>
@@ -188,7 +189,7 @@
       <a href="mailto:josephpaguirigan@gmail.com">Email</a>
     </nav>
   </div>
-  <div class="wrap"><p class="fine">© 2026 Joseph Paguirigan. Apple, App Store, iPhone and Photos are trademarks of Apple Inc. Google Gemini is a trademark of Google LLC. Dropframe is an independent app and is not affiliated with or endorsed by Apple or Google.</p></div>
+  <div class="wrap"><p class="fine">© 2026 Joseph Paguirigan. Apple, App Store, iPhone and Photos are trademarks of Apple Inc. Google Gemini is a trademark of Google LLC. Cloudflare and Cloudflare Workers AI are trademarks of Cloudflare, Inc. Dropframe is an independent app and is not affiliated with or endorsed by Apple or Google.</p></div>
 </footer>
 </body>
 </html>

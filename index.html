@@ -91,9 +91,9 @@
       </div>
       <div class="grid-3">
         <div class="card"><span class="num">01</span><h3>Choose one photo</h3><p>Pick a single photo with Apple’s photo picker, or snap a new one with the camera. Dropframe never asks for access to your full photo library.</p></div>
-        <div class="card"><span class="num">02</span><h3>Find your spot</h3><p>Search 1,000 spots instantly, browse by city and category, or tap <b>+ Add Spot</b> to create a custom public destination that isn’t in the catalog.</p></div>
+        <div class="card"><span class="num">02</span><h3>Find your spot</h3><p>Search 1,000 spots instantly, browse by city and category, or tap <b>Add Spot</b> to create a custom public destination that isn’t in the catalog.</p></div>
         <div class="card"><span class="num">03</span><h3>On-device photo check</h3><p>Before anything leaves your iPhone, Apple Vision checks the photo on-device and flags shots with no visible person, low light or a distant subject.</p></div>
-        <div class="card"><span class="num">04</span><h3>Approve AI processing</h3><p>The first time, Dropframe asks for your consent and names Google Gemini before your single photo is sent to replace the background.</p></div>
+        <div class="card"><span class="num">04</span><h3>Approve AI processing</h3><p>The first time, Dropframe asks for your consent and names Google Gemini and Cloudflare Workers AI (FLUX.2) before your single photo is sent to replace the background.</p></div>
         <div class="card"><span class="num">05</span><h3>Finish in the Darkroom</h3><p>Hold to compare before and after, then apply one of five Core Image finishes on your device — no extra swap needed.</p></div>
         <div class="card"><span class="num">06</span><h3>Export and share</h3><p>Save a 4:5 photo for Instagram or a 3-second 9:16 reveal clip for Stories, Reels and TikTok, straight to Photos.</p></div>
       </div>
@@ -104,7 +104,7 @@
     <div class="wrap">
       <div class="darkroom">
         <p class="kicker">Darkroom Studio</p>
-        <h2 id="studio">Your result, finished like a camera roll.</h2>
+        <h2 id="studio">Your result, finished like a darkroom print.</h2>
         <p>The Result Studio is a focused dark workspace for comparing, finishing and exporting.</p>
         <ul class="chips" aria-label="Core Image finishes">
           <li class="on">Natural</li><li>Golden Hour</li><li>Warm Film</li><li>Cool Daylight</li><li>CCD 04</li>
@@ -123,7 +123,7 @@
       <div class="section-head">
         <p class="kicker">Privacy-first</p>
         <h2 id="privacy">One photo. One purpose. Then it’s gone.</h2>
-        <p>Dropframe only sees the single photo you pick. With your consent, that photo is sent through Dropframe’s stateless backend to Google Gemini solely to replace the background, and it is deleted as soon as your result returns. Your photos are never stored on our servers and never used by Dropframe to train AI models.</p>
+        <p>Dropframe only sees the single photo you pick. With your consent, that photo is sent through Dropframe’s backend, which doesn’t store your photos, to Google Gemini or Cloudflare Workers AI (FLUX.2) solely to replace the background, and it is deleted as soon as your result returns. Your photos are never stored on our servers and never used by Dropframe to train AI models.</p>
         <p><a href="privacy.html">Read the Privacy Policy</a> · <a href="terms.html">Terms of Use</a></p>
       </div>
       <ul class="chips" aria-label="Privacy highlights" style="display:grid;gap:10px">
@@ -164,7 +164,7 @@
       <a href="mailto:josephpaguirigan@gmail.com">Email</a>
     </nav>
   </div>
-  <div class="wrap"><p class="fine">© 2026 Joseph Paguirigan. Apple, App Store, iPhone and Photos are trademarks of Apple Inc. Google Gemini is a trademark of Google LLC. Dropframe is an independent app and is not affiliated with or endorsed by Apple or Google.</p></div>
+  <div class="wrap"><p class="fine">© 2026 Joseph Paguirigan. Apple, App Store, iPhone and Photos are trademarks of Apple Inc. Google Gemini is a trademark of Google LLC. Cloudflare and Cloudflare Workers AI are trademarks of Cloudflare, Inc. Dropframe is an independent app and is not affiliated with or endorsed by Apple or Google.</p></div>
 </footer>
 </body>
 </html>
